@@ -15,7 +15,7 @@ For run, write it and wait:
 cd DeepCat
 py main.py <your prompt here - in example 'forest'>
 ```
-### Advance Using (256x256+1024x1024)
+### Advance Using (512x512+2048x2048)
 For run, write it and wait: 
 ```bash
 cd DeepCat
